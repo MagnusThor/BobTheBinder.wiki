@@ -52,6 +52,8 @@ http://magnusthor.github.io/BobTheBinder/
 
 Right now the documentation is in progress, as we still are working on the "**Notifiers**" , a feature of Bob that simplifies and gives the opportunity to easily add bi-directional-data-synchronizations in real-time this not the main focus at the moment.
 
+The documentation work can be found in the Wiki.
+
 ##Todo app
 
 Yes, of coz' there will be an **Todo app** example available soon :-)
