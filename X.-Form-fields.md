@@ -11,7 +11,7 @@ This applies when the elements that can be tied directly to an object property.
 When binding to a collection (array ) of objects and properties to a `<select>` form fields you must use this syntax
 
       <select id="list" data-options="options" data-bind="selectchange:options" data-with="$root.likes.value">
-                        <option data-bind="text:value,value:value,select:$root.likes.value"></option>
+         <option data-bind="text:value,value:value,select:$root.likes.value"></option>
        </select>
 
 Provide the `<select>` with the options from the model using the "selectchang"e binder , associate the object of the model that will contain the "result" of the selected options by using `data-with`.  Using _$root_ will refer to the "root" of the model of ours.
