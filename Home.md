@@ -1,4 +1,4 @@
-#BobJS wiki
+#Bob The Binder  wiki
 
 ##About
 Yet another MVVM framework - Bob The Binder is a tiny JavaScript framework for Model-View-View-Model that mainly is designed for real time applications. Awesome or super - heroic ?  No, it just reduces the list of things you have to worry about.
