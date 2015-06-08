@@ -67,7 +67,11 @@ http://magnusthor.github.io/BobTheBinder/
 
 ##Documentation
 
-Right now the development and documentation is in progress.  We still are working on the "**Notifiers**" , a feature of Bob that simplifies and gives the opportunity to easily add bi-directional-data-synchronizations in real-time this not the main focus at the moment. The Wiki contains a brief description of what BobTheBinderJS contains.
+Right now the development and documentation is in progress.  We still are working on the "**Notifiers**" , a feature of Bob that simplifies and gives the opportunity to easily add bi-directional-data-synchronizations in real-time this not the main focus at the moment. 
+
+A first version of the notifier implementation can be found on - https://github.com/MagnusThor/BobTheBinder/wiki/8.-Notifiers
+
+The Wiki contains a brief description of what BobTheBinderJS contains.
 
 ##Roadmap
 
