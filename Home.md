@@ -79,8 +79,7 @@ TBD
 
 ##Todo app
 
-Yes, of coz' there will be an **Todo app** example available soon.  
-Until then you can have a look at a few simple examples found here - http://magnusthor.github.io/BobTheBinder/
+http://magnusthor.github.io/BobTheBinder/todo/default.html/
 
 
 ##Licence
