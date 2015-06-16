@@ -3,7 +3,15 @@
 ##About
 Yet another MVVM framework - Bob The Binder is a tiny JavaScript framework for Model-View-View-Model that mainly is designed for real time applications. Awesome or super - heroic ?  No, it just reduces the list of things you have to worry about.  
 
-At this url you can find a simple realtime todo app using Bob The Binder - http://magnusthor.github.io/BobTheBinder/todo/default.html
+At this url you can find a simple realtime todo app using Bob The Binder - 
+
+http://magnusthor.github.io/BobTheBinder/todo/default.html
+
+At the following url you find an example using WebRTC and Bob The Binders ArrayBuffer (BinarySupport)
+
+http://magnusthor.github.io/BobTheBinder/fileshare/
+
+
 
 ##Requirements
 
